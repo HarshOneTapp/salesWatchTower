@@ -6,7 +6,7 @@ project: "SALES"
 source_type: "brd"
 doc_version: "v0.1"
 from: ""
-date: "2026-12-21T06:01:04.547234+00:00"
+date: "2026-12-21T06:16:02.045423+00:00"
 subject: "BRD-RCPL-Sales-Watchtower-v0.1.docx"
 ---
 
